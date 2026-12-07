@@ -1,1 +1,5 @@
-# epic-error-team.github.io
+# Epic Error Team
+
+A team that makes games as a hobby.
+
+# test
