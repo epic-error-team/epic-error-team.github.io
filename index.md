@@ -1,3 +1,8 @@
-We are Epic Error, we make games for fun, we also sometimes make games for free.
+# We are Epic Error, we make games for fun, we also sometimes make games for free.
 
-<span style="color: white">We are Epic Error, we make games for fun, we also sometimes make games for free.</span>
+# This is our website for you to check:
+- Game links
+- Bug fixes
+- Updates
+- Socials
+
