@@ -11,14 +11,14 @@
 * [Our game links](game-links.md)
 * [Bug fix notice](bug-fix-notice.md)
 
-- **Our Epic Error Team's member:**
+**Our Epic Error Team's member:**
 
-Programmers : T0psta7r and Winter
+Programmers :  **T0psta7r and Winter**
 
-Writers     : Juzpiter
+Writers     : **Juzpiter**
 
-Testers     : Soday and Imo
+Testers     : **Soday and Imo**
 
-Artist      : Daly and Seb
+Artist      : **Daly and Seb**
 
-Music artist: Seb
+Music artist: **Seb*
