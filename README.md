@@ -1,5 +1,8 @@
 # Epic Error Team
+## test
+### test
+###### test
 
-A team that makes games as a hobby.
+A team that makes games as a hobby, and sometimes makes them for free.
 
-# test
+This is our website for you to see:
