@@ -13,14 +13,14 @@
 
 **Our Epic Error Team's member:**
 
-Programmers :  **T0psta7r and Winter**
+| Name     | Role                 |
+|----------|----------------------|
+| T0psta7r | Programmer           |
+| Juzpiter | Writer, Voice actor  |
+| Daly     | Artist               |
+| Seb      | Artist, Music Artist |
+| Soday    | Tester               |
+| Nova     |                      |
+| Imo      | Tester               |
 
-Writers     : **Juzpiter**
-
-Testers     : **Soday and Imo**
-
-Artist      : **Daly and Seb**
-
-Music artist: **Seb*
-
----------------------------------------------------------------------
+---
