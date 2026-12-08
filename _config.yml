@@ -1,6 +1,5 @@
 title: Epic Error Team
 description: Welcome to our website
-theme: minima
 remote_theme: jekyll/minima
 plugins:
   - jekyll-remote-theme
