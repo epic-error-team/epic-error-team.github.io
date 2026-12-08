@@ -17,3 +17,6 @@ Talk with people and get all of the things like bug fix notice in our Discord se
 
 Our email: <email@example.com>.
 Email us if you need help.
+
+
+* [Go back](index.md) to the front page.
