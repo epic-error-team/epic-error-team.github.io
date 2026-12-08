@@ -12,4 +12,5 @@ You can get our game's source code, games, and etc.
 Talk with people and get all of the things like bug fix notice in our Discord server too.
 
 Our email: <email@example.com>
+
 Email us if you need help.
