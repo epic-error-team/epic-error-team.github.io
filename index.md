@@ -1,8 +1,8 @@
 # We are Epic Error, we make games for fun, we also sometimes make games for free.
 
 # This is our website for you to check:
-- Game links
-- Bug fixes
-- Updates
-- Socials
+- **Game links**
+- **Bug fixes**
+- **Updates**
+- **Socials**
 
