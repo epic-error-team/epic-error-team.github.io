@@ -3,13 +3,13 @@
 # This is our website for you to check:
 - **Medias**
 - **Game links**
-- **Bug fixes**
+- **Bug fix notice**
 - **Medias**
 
-# Check our pages
+# Visit our other pages
 * [Our Medias](media.md)
 * [Our game links](game-links.md)
-* [Bug fixes notice](bug-fixes.md)
+* [Bug fix notice](bug-fix-notice.md)
 
 Our Epic Error Team's member:
  1. Programmers:
