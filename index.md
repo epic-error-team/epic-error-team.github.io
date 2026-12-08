@@ -12,12 +12,12 @@
 * [Bug fixes notice](bug-fixes.md)
 
 Our Epic Error Team's member:
- 1. * Programmers:
+ 1. Programmers:
    - T0psta7r
    - Winter
        
 2. Writer:
-   - * Juzpiter
+   -  Juzpiter
      
 3. Testers:
    - Soday
