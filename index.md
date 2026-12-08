@@ -20,7 +20,7 @@
 | Daly     | Artist               |
 | Seb      | Artist, Music Artist |
 | Soday    | Tester               |
-| Nova     |                      |
+| Nova     | Artist               |
 | Imo      | Tester               |
 
 ---
