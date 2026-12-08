@@ -4,7 +4,7 @@
 - **Medias**
 - **Game links**
 - **Bug fix notice**
-- **Medias**
+- **Updates**
 
 # Visit our other pages
 * [Our Medias](media.md)
