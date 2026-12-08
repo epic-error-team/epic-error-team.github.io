@@ -7,3 +7,4 @@
 - **Socials**
 
 # Check our pages
+* [Our Socials](socials.md)
