@@ -1,13 +1,13 @@
 # We are Epic Error, we make games for fun, we also sometimes make games for free.
 
 # This is our website for you to check:
+- **Medias**
 - **Game links**
 - **Bug fixes**
-- **Updates**
-- **Socials**
+- **Medias**
 
 # Check our pages
-* [Our Socials](socials.md)
+* [Our Medias](media.md)
 * [Our game links](game-links.md)
 * [Bug fixes notice](bug-fixes.md)
 
