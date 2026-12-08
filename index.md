@@ -8,3 +8,5 @@
 
 # Check our pages
 * [Our Socials](socials.md)
+* [Our game links](game-links.md)
+* [Bug fixes notice](bug-fixes.md)
