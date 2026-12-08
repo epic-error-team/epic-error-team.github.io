@@ -22,5 +22,6 @@
 | Soday    | Tester               |
 | Nova     | Artist               |
 | Imo      | Tester               |
+| Winter   | Programmer           |
 
 ---
