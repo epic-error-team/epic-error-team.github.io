@@ -11,7 +11,7 @@
 * [Our game links](game-links.md)
 * [Bug fix notice](bug-fix-notice.md)
 
-**Our Epic Error Team's member:**
+**Our Epic Error Team's member and role:**
 
 | Name     | Role                 |
 |----------|----------------------|
