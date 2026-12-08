@@ -19,4 +19,4 @@ Our email: <email@example.com>.
 Email us if you need help.
 
 
-* [Go back](index.md) to the front page.
+- **[Go back](index.md) to the front page.**
