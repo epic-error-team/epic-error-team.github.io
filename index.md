@@ -8,6 +8,7 @@
 * [Our Medias](media.md)
 * [Our game links](game-links.md)
 * [Bug fix notice](bug-fix-notice.md)
+* [Updates](updates.md)
 
 **Our Epic Error Team's member and role:**
 
