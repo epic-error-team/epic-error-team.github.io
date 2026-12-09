@@ -1,10 +1,8 @@
 # We are Epic Error, we make games for fun, we also sometimes make games for free.
 
-# This is our website for you to check:
-- **Medias**
-- **Game links**
-- **Bug fix notice**
-- **Updates**
+# This website is for you to check things like, game releases, our medias, bug fix notice ad etc, this website is for information about our games and things.
+
+# Have fun playing our games!
 
 # Visit our other pages
 * [Our Medias](media.md)
